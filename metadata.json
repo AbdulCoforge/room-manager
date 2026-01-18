@@ -1,0 +1,5 @@
+{
+  "name": "RentFlow Pro - Admin Dashboard",
+  "description": "An enterprise-grade property management dashboard built with React, TypeScript, and Tailwind CSS using Atomic Design principles. Features room management, billing overviews, and automated invoice calculations.",
+  "requestFramePermissions": []
+}
